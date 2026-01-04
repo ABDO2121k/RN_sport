@@ -1,0 +1,12 @@
+torch
+ultralytics
+opencv-python
+pillow
+scikit-image
+scikit-learn
+streamlit
+pandas
+numpy
+requests
+pyyaml
+plotly
